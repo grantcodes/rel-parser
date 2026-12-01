@@ -29,7 +29,7 @@ jobs:
         name: Checkout code
         if: ${{ steps.release.outputs.release_created }}
 
-      - uses: pnpm/action-setup@v4
+      - uses: pnpm/action-setup@v6
         name: Setup pnpm
         if: ${{ steps.release.outputs.release_created }}
 
